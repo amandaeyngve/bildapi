@@ -5,7 +5,8 @@ var BilSchema = new mongoose.Schema(
     reg: String,
     color: String,
     brand: String,
-    model: String
+    model: String,
+    image: String
   },
   {
     collection: 'bilar'
@@ -13,3 +14,4 @@ var BilSchema = new mongoose.Schema(
 );
 
 module.exports = mongoose.model('BilModel', BilSchema);
+
